@@ -1,0 +1,9 @@
+Video URL:
+https://anize23.github.io/player/?list=https://raw.githubusercontent.com/anize23/f735acf66ff2e7ac/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://anize23.github.io/player/?list=https://raw.githubusercontent.com/anize23/f735acf66ff2e7ac/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Toonworld4all.me): https://user-images.lasyhost.tech/subtitles/e6e2103c1587cbe9d92767524e159ca2.ass
+  - eng (Toonworld4all.me): https://user-images.lasyhost.tech/subtitles/c54fd3ce060a65a6c532b9eb3b71efb5.srt
